@@ -1,0 +1,58 @@
+spring:
+  application:
+    name: ecomerce-payment-api
+
+server:
+  port: ${SERVER_PORT:8081}
+
+management:
+  endpoints:
+    web:
+      base-path: /actuator
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when_authorized
+      probes:
+        enabled: true
+  health:
+    livenessstate:
+      enabled: true
+    readinessstate:
+      enabled: true
+
+info:
+  app:
+    name: ${spring.application.name}
+    description: EasyCommerce Payment API
+    version: 0.0.1-SNAPSHOT
+
+payment:
+  provider: ${PAYMENT_PROVIDER:mock}
+  cors:
+    allowed-origins:
+      - ${CORS_ALLOWED_ORIGIN:http://localhost:5173}
+    allowed-methods:
+      - GET
+      - POST
+      - PUT
+      - PATCH
+      - DELETE
+      - OPTIONS
+    allowed-headers:
+      - "*"
+    allow-credentials: true
+  security:
+    enabled: ${PAYMENT_SECURITY_ENABLED:false}
+    public-paths:
+      - /actuator/health
+      - /actuator/health/**
+      - /actuator/info
+  mercadopago:
+    base-url: ${MP_BASE_URL:https://api.mercadopago.com}
+    access-token: ${MP_ACCESS_TOKEN:}
+    notification-url: ${MP_NOTIFICATION_URL:}
+    statement-descriptor: ${MP_STATEMENT_DESCRIPTOR:}
+    request-timeout-ms: ${MP_REQUEST_TIMEOUT_MS:10000}
+
