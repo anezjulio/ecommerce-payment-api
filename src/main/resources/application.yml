@@ -1,6 +1,6 @@
 spring:
   application:
-    name: ecomerce-payment-api
+    name: ecommerce-payment-api
 
 server:
   port: ${SERVER_PORT:8081}
@@ -55,4 +55,3 @@ payment:
     notification-url: ${MP_NOTIFICATION_URL:}
     statement-descriptor: ${MP_STATEMENT_DESCRIPTOR:}
     request-timeout-ms: ${MP_REQUEST_TIMEOUT_MS:10000}
-

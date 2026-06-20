@@ -1,4 +1,4 @@
-# ecomerce-payment-api
+# ecommerce-payment-api
 
 API de pagos para EasyCommerce con Spring Boot 3, Java 21 y una estructura hexagonal simple.
 
@@ -154,8 +154,8 @@ $env:MP_ACCESS_TOKEN="APP_USR-..."
 ## Docker
 
 ```powershell
-docker build -t ecomerce-payment-api .
-docker run --rm -p 8081:8081 -e PAYMENT_PROVIDER=mock ecomerce-payment-api
+docker build -t ecommerce-payment-api .
+docker run --rm -p 8081:8081 -e PAYMENT_PROVIDER=mock ecommerce-payment-api
 ```
 
 Con MercadoPago:
@@ -164,6 +164,5 @@ Con MercadoPago:
 docker run --rm -p 8081:8081 `
   -e PAYMENT_PROVIDER=mercadopago `
   -e MP_ACCESS_TOKEN=APP_USR-... `
-  ecomerce-payment-api
+  ecommerce-payment-api
 ```
-

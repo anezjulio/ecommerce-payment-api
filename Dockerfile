@@ -9,6 +9,5 @@ FROM eclipse-temurin:21-jre
 WORKDIR /app
 ENV SERVER_PORT=8081
 EXPOSE 8081
-COPY --from=build /workspace/target/ecomerce-payment-api-0.0.1-SNAPSHOT.jar app.jar
+COPY --from=build /workspace/target/ecommerce-payment-api-0.0.1-SNAPSHOT.jar app.jar
 ENTRYPOINT ["java", "-jar", "/app/app.jar"]
-

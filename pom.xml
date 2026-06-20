@@ -9,9 +9,9 @@
 		<relativePath/>
 	</parent>
 	<groupId>com.easycommerce</groupId>
-	<artifactId>ecomerce-payment-api</artifactId>
+	<artifactId>ecommerce-payment-api</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>ecomerce-payment-api</name>
+	<name>ecommerce-payment-api</name>
 	<description>EasyCommerce Payment API</description>
 	<properties>
 		<java.version>21</java.version>
@@ -86,4 +86,3 @@
 	</build>
 
 </project>
-

@@ -6,10 +6,9 @@ import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
 
 @SpringBootApplication
 @ConfigurationPropertiesScan
-public class EcomercePaymentApiApplication {
+public class EcommercePaymentApiApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(EcomercePaymentApiApplication.class, args);
+        SpringApplication.run(EcommercePaymentApiApplication.class, args);
     }
 }
-
